@@ -2,6 +2,7 @@ plotIncidence
 -------------
 To install it: 
 ```r
+library(devtools)
 install_github("Hackout2/time/plotIncidence")
 ```
 To try it:
