@@ -9,6 +9,7 @@ Currently available pages are:
 * [Agenda: what do we do?](Agenda)
 * [Teams: who does what?](Teams)
 * [Tools for package development](Tools for package development)
+* [Data resources](Data resources)
 * [Discussion Notes](Notes)
 <br>
 <br>
