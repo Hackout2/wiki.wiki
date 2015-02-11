@@ -10,3 +10,9 @@ To try it:
 library(plotIncidence)
 example(plotIncidence)
 ```
+
+# mapData
+
+```r
+devtools::install_github("hackout2/mapData")
+```
