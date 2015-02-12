@@ -13,7 +13,8 @@ example(plotIncidence)
 
 linelist2ts
 -----------
-
+Micropackage providing the Hagelloch 1861 measles outbreak as obkData object and some extensions of the OutbreakTools::get.incidence function to allow for doBy statements and conversion to xts objects. The demo
+shows some basic visualizations of xts/zoo objects (ggplot2, dygraph).
 To install it: 
 ```r
 library("devtools")
