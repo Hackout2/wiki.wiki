@@ -13,8 +13,9 @@ example(plotIncidence)
 
 ## try mapIncidence 
 data(zombie_outbreak)
-mapIncidence(head(zombie_outbreak,5000), 3, "x.coord","y.coord", fill.by="gender", zoom=12)
-
+mapIncidence(head(zombie_outbreak,5000), 3, 
+             "x.coord","y.coord", fill.by="gender", 
+             zoom=12)
 ```
 
 linelist2ts
