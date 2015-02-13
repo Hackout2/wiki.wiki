@@ -1,4 +1,4 @@
-plotIncidence
+vizIncidence
 -------------
 To install it: 
 ```r
