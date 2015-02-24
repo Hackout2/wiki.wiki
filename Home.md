@@ -6,7 +6,7 @@ This wiki uses [markdown syntax](http://sourceforge.net/p/hackout2/wiki/markdown
 
 Currently available pages are:
 
-* [Outcomes](Outcomes of Hackout2: GRINDER)
+* [Outcomes of Hackout2: GRINDER](Outcomes)
 * [Agenda: what do we do?](Agenda)
 * [Teams: who does what?](Teams)
 * [Tools for package development](Tools for package development)
@@ -16,7 +16,6 @@ Currently available pages are:
 <br>
 <br>
 <br>
-
 
 
 
