@@ -1,6 +1,6 @@
 ##New packages
 
-### incidence
+#### incidence
 * **Package name:** incidence
 * **Maintainer:** [Thibaut Jombart](https://github.com/thibautjombart)
 * **URL:** [https://github.com/Hackout2/incidence](https://github.com/Hackout2/incidence)
@@ -27,7 +27,7 @@ mapIncidence(head(zombie_outbreak,20000), 3, "x.coord","y.coord",
 
 
 
-### other package - maps
+#### other package - maps
 * **Package name:** ???
 * **URL:** [https://...](https://...)
 * **Status:** all good, xxx needs more work, etc.
@@ -37,18 +37,7 @@ mapIncidence(head(zombie_outbreak,20000), 3, "x.coord","y.coord",
 
 
 
-### other package - format
-* **Package name:** ???
-* **URL:** [https://...](https://...)
-* **Status:** all good, xxx needs more work, etc.
-* **Can be installed:** yes/no
-* **Passes the check:** yes/no
-* **Short description:** what does your package do?
-
-
-
-
-### other package - contacts
+#### other package - format
 * **Package name:** ???
 * **URL:** [https://...](https://...)
 * **Status:** all good, xxx needs more work, etc.
@@ -59,7 +48,18 @@ mapIncidence(head(zombie_outbreak,20000), 3, "x.coord","y.coord",
 
 
 
-### other package - interactive phylogenies
+#### other package - contacts
+* **Package name:** ???
+* **URL:** [https://...](https://...)
+* **Status:** all good, xxx needs more work, etc.
+* **Can be installed:** yes/no
+* **Passes the check:** yes/no
+* **Short description:** what does your package do?
+
+
+
+
+#### other package - interactive phylogenies
 * **Package name:** ???
 * **URL:** [https://...](https://...)
 * **Status:** all good, xxx needs more work, etc.
@@ -85,5 +85,5 @@ mapIncidence(head(zombie_outbreak,20000), 3, "x.coord","y.coord",
 ***
 ##Other contributions
 
-### The *EpiJson* format
+#### The *EpiJson* format
 ...
