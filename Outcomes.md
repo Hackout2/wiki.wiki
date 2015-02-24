@@ -20,9 +20,8 @@ example(plotIncidence)
 
 ## try mapIncidence 
 data(zombie_outbreak)
-mapIncidence(head(zombie_outbreak,20000), 3, 
-             "x.coord","y.coord", fill.by="gender", 
-             jitter=0, zoom=15)
+mapIncidence(head(zombie_outbreak,20000), 3, "x.coord","y.coord",
+             fill.by="gender", jitter=0, zoom=15)
 ```
 
 ##Contributions to existing packages
