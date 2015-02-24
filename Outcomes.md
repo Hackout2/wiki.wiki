@@ -2,7 +2,7 @@
 
 ### incidence
 * **Package name:** incidence
-* **URL:** [https://github.com/Hackout2/incidence]
+* **URL:** [https://github.com/Hackout2/incidence](https://github.com/Hackout2/incidence)
 * **Status:** shiny bit needs more work
 * **Can be installed:** yes.
 * **Passes the check:** yes.
