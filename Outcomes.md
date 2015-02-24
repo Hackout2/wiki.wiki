@@ -4,7 +4,7 @@
 * **Package name:** incidence
 * **Maintainer:** [Thibaut Jombart](https://github.com/thibautjombart)
 * **URL:** [https://github.com/Hackout2/incidence](https://github.com/Hackout2/incidence)
-* **Status:** shiny bit needs more work
+* **Status:** shiny bit needs more work, disabled for now
 * **Can be installed:** yes.
 * **Passes the check:** yes.
 * **Short description:** computation and visualisation of incidence.
