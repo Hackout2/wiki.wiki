@@ -1,4 +1,4 @@
-#New packages
+##New packages
 
 ### incidence
 * **Package name:** incidence
@@ -25,8 +25,8 @@ mapIncidence(head(zombie_outbreak,20000), 3,
              jitter=0, zoom=15)
 ```
 
-#Contributions to existing packages
+##Contributions to existing packages
 
-#Non-packaged code
+##Non-packaged code
 
-#Other contributions
+##Other contributions
