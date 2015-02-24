@@ -15,14 +15,14 @@ library(devtools)
 install_github("Hackout2/incidence")
 
 ## try plotIncidence
-library(plotIncidence)
+library(incidence)
 example(plotIncidence)
 
 ## try mapIncidence 
 data(zombie_outbreak)
-mapIncidence(head(zombie_outbreak,5000), 3, 
+mapIncidence(head(zombie_outbreak,20000), 3, 
              "x.coord","y.coord", fill.by="gender", 
-             zoom=12)
+             jitter=0, zoom=15)
 ```
 
 #Contributions to existing packages
