@@ -84,3 +84,6 @@ mapIncidence(head(zombie_outbreak,20000), 3, "x.coord","y.coord",
 
 ***
 ##Other contributions
+
+### The EpiJson format
+...
