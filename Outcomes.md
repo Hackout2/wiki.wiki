@@ -2,7 +2,7 @@
 
 ### incidence
 * **Package name:** incidence
-* **Maintainer:** (@thibautjombart)
+* **Maintainer:** Thibaut Jombart
 * **URL:** [https://github.com/Hackout2/incidence](https://github.com/Hackout2/incidence)
 * **Status:** shiny bit needs more work
 * **Can be installed:** yes.
@@ -70,8 +70,17 @@ mapIncidence(head(zombie_outbreak,20000), 3, "x.coord","y.coord",
 
 
 
+***
 ##Contributions to existing packages
 
+
+
+
+***
 ##Non-packaged code
 
+
+
+
+***
 ##Other contributions
