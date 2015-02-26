@@ -27,7 +27,14 @@ mapIncidence(head(zombie_outbreak,20000), 3, "x.coord","y.coord",
 
 
 
-#### other package - maps
+#### other package - maps (two packages; mapR and mapData
+* **Package name:** mapData
+* **URL:** [https://github.com/Hackout2/mapData](https://github.com/Hackout2/mapData)
+* **Status:** Needs some fixes to install and pass checks properly.
+* **Can be installed:** yes/no
+* **Passes the check:** no
+* **Short description:**  A set of helper functions to manipulate outbreak data in preparation for interactive mapping
+
 * **Package name:** ???
 * **URL:** [https://...](https://...)
 * **Status:** all good, xxx needs more work, etc.
