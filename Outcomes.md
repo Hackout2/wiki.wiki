@@ -35,7 +35,7 @@ mapIncidence(head(zombie_outbreak,20000), 3, "x.coord","y.coord",
 * **Passes the check:** no
 * **Short description:**  A set of helper functions to manipulate outbreak data in preparation for interactive mapping
 
-* **Package name:** ???
+* **Package name:** mapR
 * **URL:** [https://...](https://...)
 * **Status:** all good, xxx needs more work, etc.
 * **Can be installed:** yes/no
