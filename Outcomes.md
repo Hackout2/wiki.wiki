@@ -46,15 +46,25 @@ mapIncidence(head(zombie_outbreak,20000), 3, "x.coord","y.coord",
 
 
 
-#### other package - format
-* **Package name:** ???
-* **URL:** [https://...](https://...)
-* **Status:** all good, xxx needs more work, etc.
-* **Can be installed:** yes/no
-* **Passes the check:** yes/no
-* **Short description:** what does your package do?
+#### EpiJSON
+* **Package name:** EpiJSON
+* **Maintainer:** [Andy South](https://github.com/AndySouth), [Tom Finnae](https://github.com/twomagpi)
+* **URL:** [https://github.com/Hackout2/format](https://github.com/Hackout2/format)
+* **Status:** conversions that are in do work, still a couple to do. Just trying to get vignette to work following installation from github. Workflows need to be developed linking this to other packages. Code needs checking and add warnings and protection. Unit tests using testthat.
+* **Can be installed:** yes
+* **Passes the check:** yes
+* **Short description:** EpiJSON the format is a well-defined yet flexible JSON format for storing epidemiological data, particularly that relating to infectious disease outbreaks. EpiJSON the R package supplies a class and functions to convert between the EpiJSON format and other formats such as obkData, data.frame and sp spatial objects.
 
+Demo code:
+```r
+## install package
+library(devtools)
+install_github("Hackout2/format/EpiJSON",build_vignettes=TRUE)
 
+## view vignette
+vignette( "EpiJSON_Vignette", package = "EpiJSON")
+## hmmm not working yet ....
+```
 
 
 #### other package - contacts
