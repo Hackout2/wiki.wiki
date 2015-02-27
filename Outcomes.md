@@ -90,7 +90,7 @@ mapIncidence(head(zombie_outbreak,20000), 3, "x.coord","y.coord",
 Demo code:
 ```r
 ## install package
-library(epiphylo)
+library(devtools)
 install_github("Hackout2/epiphylo")
 
 ## try epiphylo
