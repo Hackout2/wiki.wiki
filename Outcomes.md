@@ -50,7 +50,7 @@ mapIncidence(head(zombie_outbreak,20000), 3, "x.coord","y.coord",
 * **Package name:** EpiJSON
 * **Maintainer:** [Andy South](https://github.com/AndySouth), [Tom Finnae](https://github.com/twomagpi)
 * **URL:** [https://github.com/Hackout2/format](https://github.com/Hackout2/format)
-* **Status:** conversions that are in do work, still a couple to do. Just trying to get vignette to work following installation from github. Workflows need to be developed linking this to other packages. Code needs checking and add warnings and protection. Unit tests using testthat.
+* **Status:** conversions that are in do work, still a couple to do. Workflows need to be developed linking this to other packages. Code needs checking and add warnings and protection. More documentation needed. Unit tests using testthat. I think good few days work to get this to a level where we can push it to people.
 * **Can be installed:** yes
 * **Passes the check:** yes
 * **Short description:** EpiJSON the format is a well-defined yet flexible JSON format for storing epidemiological data, particularly that relating to infectious disease outbreaks. EpiJSON the R package supplies a class and functions to convert between the EpiJSON format and other formats such as obkData, data.frame and sp spatial objects.
@@ -63,7 +63,6 @@ install_github("Hackout2/format/EpiJSON",build_vignettes=TRUE)
 
 ## view vignette
 vignette( "EpiJSON_Vignette", package = "EpiJSON")
-## hmmm not working yet ....
 ```
 
 
@@ -128,5 +127,6 @@ The analysis of haplotypes (unique sequences) from sets of DNA data has been gre
 ***
 ##Other contributions
 
-#### The *EpiJson* format
-...
+#### The *EpiJSON* format
+The EpiJSON data format facilitates the use and structured interchange of epidemiological information in an unambiguous way independent of programming language, resolving problems related with having multiple data formats.
+See further information on the [R-epi project page](https://sites.google.com/site/therepiproject/resources/the-unified-epi-format) and in the description of the EpiJSON package above. 
