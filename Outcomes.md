@@ -78,11 +78,35 @@ mapIncidence(head(zombie_outbreak,20000), 3, "x.coord","y.coord",
 
 
 
+#### epiphylo
+* **Package name:** epiphylo
+* **Maintainer:** [Emmanuel Paradis](https://github.com/emmanuelparadis)
+* **URL:** [https://github.com/Hackout2/epiphylo](https://github.com/Hackout2/epiphylo)
+* **Status:** all good, function names are provisional
+* **Can be installed:** yes.
+* **Passes the check:** (to be tested).
+* **Short description:** graphical exploration of genetic data from outbreaks.
+
+Demo code:
+```r
+## install package
+library(epiphylo)
+install_github("Hackout2/epiphylo")
+
+## try epiphylo
+library(epiphylo)
+data(ToyOutbreak)
+alignment_explorer(ToyOutbreak)
+tree_obkData(ToyOutbreak)
+tree_time_2(ToyOutbreak)
+```
+
 
 ***
 ##Contributions to existing packages
 
-
+#### pegas
+The analysis of haplotypes (unique sequences) from sets of DNA data has been greatly improved during the hackathon.
 
 
 ***
