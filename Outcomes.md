@@ -67,12 +67,16 @@ vignette( "EpiJSON_Vignette", package = "EpiJSON")
 
 
 #### other package - contacts
-* **Package name:** ???
+* **Package name:** OutbreakExplorer
 * **URL:** [https://...](https://...)
-* **Status:** all good, xxx needs more work, etc.
-* **Can be installed:** yes/no
-* **Passes the check:** yes/no
-* **Short description:** what does your package do?
+* **Status:** package still needs to be organised (documentation incomplete/absent); stand-alone R functions good or nearly so; shiny app working well, but still needs some work: adding code to (i) enable users to import their own data, (ii) enable users to export/save graphics they have created, (iii) minor modifications to the outbreaker actionButton functionality to allow users to start/stop outbreaker when they wish. 
+* **Can be installed:** yes/no (NO)
+* **Passes the check:** yes/no (NO)
+* **Short description:** what does your package do? 
+
+[**BREF:] OutbreakExplorer is a package containing tools for the visualisation and analysis of contact data collected during disease outbreaks. Additionally, through integration with package outbreaker, OutbreakExplorer allows users to reconstruct the most likely path of transmission within any given contact network based on available genetic sequence and epi data. 
+
+[**MORE DETAILED:] The package contains both stand-alone R functions as well as a shiny-based graphical user interface for these functions. User-submitted contact data can be represented in contact network graphs, whose change over time can be visualised (i) in a sequence of snapshot plots or as a movie composed of these snapshots [in the stand-alone R functions] and (ii) by either selecting a specific date or moving a slider between days [in the shiny app]. Network data can also be summarised in data tables. Three additional types of plots can be produced, showing: (i) incidence, (ii) degree distributions, (iii) bubble plots. Finally, once contact network data has been plotted, OutbreakExplorer can also be used to run the function outbreaker (from R package outbreaker) which reconstructs the likely path of transmission between individuals in the network based on available genetic sequence and epi data. 
 
 
 
