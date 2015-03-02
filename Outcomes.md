@@ -48,7 +48,7 @@ mapIncidence(head(zombie_outbreak,20000), 3, "x.coord","y.coord",
 
 #### EpiJSON
 * **Package name:** EpiJSON
-* **Maintainer:** [Andy South](https://github.com/AndySouth), [Tom Finnae](https://github.com/twomagpi)
+* **Maintainer:** [Andy South](https://github.com/AndySouth), [Tom Finnie](https://github.com/twomagpi)
 * **URL:** [https://github.com/Hackout2/format](https://github.com/Hackout2/format)
 * **Status:** conversions that are in do work, still a couple to do. Workflows need to be developed linking this to other packages. Code needs checking and add warnings and protection. More documentation needed. Unit tests using testthat. I think good few days work to get this to a level where we can push it to people.
 * **Can be installed:** yes
