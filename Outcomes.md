@@ -81,15 +81,19 @@ vignette( "EpiJSON_Vignette", package = "EpiJSON")
 
 
 
-#### other package - interactive phylogenies
-* **Package name:** ???
-* **URL:** [https://...](https://...)
-* **Status:** all good, xxx needs more work, etc.
-* **Can be installed:** yes/no
-* **Passes the check:** yes/no
-* **Short description:** what does your package do?
+#### epiwidget
+* **Package name:** epiwidget
+* **Maintainer:** [https://github.com/sdwfrost](Simon Frost)
+* **URL:** [http://github.com/sdwfrost/epiwidgets](http://github.com/sdwfrost/epiwidgets)
+* **Status:** can be installed
+* **Can be installed:** yes
+* **Passes the check:** unknown
+* **Short description:** useful html widgets for epidemics analysis; includes interactive phylogeny visualisation
 
-
+```r
+library(devtools)
+install_github("sdwfrost/epiwidget")
+```
 
 #### epiphylo
 * **Package name:** epiphylo
