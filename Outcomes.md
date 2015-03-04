@@ -1,6 +1,6 @@
 ##New packages
 
-#### incidence
+### incidence
 * **Package name:** incidence
 * **Maintainer:** [Thibaut Jombart](https://github.com/thibautjombart)
 * **URL:** [https://github.com/Hackout2/incidence](https://github.com/Hackout2/incidence)
@@ -27,7 +27,7 @@ mapIncidence(head(zombie_outbreak,20000), 3, "x.coord","y.coord",
 
 
 
-#### mapData
+### mapData
 * **Package name:** mapData
 * **URL:** [https://github.com/Hackout2/mapData](https://github.com/Hackout2/mapData)
 * **Status:** Can't be installed.
@@ -46,7 +46,7 @@ mapIncidence(head(zombie_outbreak,20000), 3, "x.coord","y.coord",
 
 
 
-#### EpiJSON
+### EpiJSON
 * **Package name:** EpiJSON
 * **Maintainer:** [Andy South](https://github.com/AndySouth), [Tom Finnie](https://github.com/twomagpi)
 * **URL:** [https://github.com/Hackout2/format](https://github.com/Hackout2/format)
@@ -66,7 +66,7 @@ vignette( "EpiJSON_Vignette", package = "EpiJSON")
 ```
 
 
-#### contacts
+### contacts
 * **Package name:** OutbreakExplorer
 * **URL:** [https://...](https://...)
 * **Status:** package still needs to be organised (documentation incomplete/absent); stand-alone R functions good or nearly so; shiny app working well, but still needs some work: adding code to (i) enable users to import their own data, (ii) enable users to export/save graphics they have created, (iii) minor modifications to the outbreaker actionButton functionality to allow users to start/stop outbreaker when they wish. 
@@ -81,7 +81,7 @@ vignette( "EpiJSON_Vignette", package = "EpiJSON")
 
 
 
-#### epiwidget
+### epiwidget
 * **Package name:** epiwidget
 * **Maintainer:** [Simon Frost](https://github.com/sdwfrost)
 * **URL:** [http://github.com/sdwfrost/epiwidgets](http://github.com/sdwfrost/epiwidgets)
@@ -98,7 +98,7 @@ install_github("sdwfrost/epiwidget")
 Examples can be found [there](http://github.com/sdwfrost/epiwidgets/blob/master/vignettes/getting_started.Rmd).
 
 
-#### epiphylo
+### epiphylo
 * **Package name:** epiphylo
 * **Maintainer:** [Emmanuel Paradis](https://github.com/emmanuelparadis)
 * **URL:** [https://github.com/Hackout2/epiphylo](https://github.com/Hackout2/epiphylo)
@@ -125,7 +125,7 @@ tree_time_2(ToyOutbreak)
 ***
 ##Contributions to existing packages
 
-#### pegas
+### pegas
 The analysis of haplotypes (unique sequences) from sets of DNA data has been greatly improved during the hackathon.
 
 
@@ -138,6 +138,6 @@ The analysis of haplotypes (unique sequences) from sets of DNA data has been gre
 ***
 ##Other contributions
 
-#### The *EpiJSON* format
+### The *EpiJSON* format
 The EpiJSON data format facilitates the use and structured interchange of epidemiological information in an unambiguous way independent of programming language, resolving problems related with having multiple data formats.
 See further information on the [R-epi project page](https://sites.google.com/site/therepiproject/resources/the-unified-epi-format) and in the description of the EpiJSON package above. 
