@@ -66,7 +66,7 @@ vignette( "EpiJSON_Vignette", package = "EpiJSON")
 ```
 
 
-### contacts
+### OutbreakExplorer
 * **Package name:** OutbreakExplorer
 * **URL:** [https://...](https://...)
 * **Status:** package still needs to be organised (documentation incomplete/absent); stand-alone R functions good or nearly so; shiny app working well, but still needs some work: adding code to (i) enable users to import their own data, (ii) enable users to export/save graphics they have created, (iii) minor modifications to the outbreaker actionButton functionality to allow users to start/stop outbreaker when they wish. 
