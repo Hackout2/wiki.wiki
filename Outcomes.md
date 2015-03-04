@@ -83,7 +83,7 @@ vignette( "EpiJSON_Vignette", package = "EpiJSON")
 
 #### epiwidget
 * **Package name:** epiwidget
-* **Maintainer:** [https://github.com/sdwfrost](Simon Frost)
+* **Maintainer:** [Simon Frost](https://github.com/sdwfrost)
 * **URL:** [http://github.com/sdwfrost/epiwidgets](http://github.com/sdwfrost/epiwidgets)
 * **Status:** can be installed
 * **Can be installed:** yes
