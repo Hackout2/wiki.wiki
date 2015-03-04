@@ -95,6 +95,9 @@ library(devtools)
 install_github("sdwfrost/epiwidget")
 ```
 
+Examples can be found [there](http://github.com/sdwfrost/epiwidgets/blob/master/vignettes/getting_started.Rmd).
+
+
 #### epiphylo
 * **Package name:** epiphylo
 * **Maintainer:** [Emmanuel Paradis](https://github.com/emmanuelparadis)
