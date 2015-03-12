@@ -38,11 +38,12 @@ mapIncidence(head(zombie_outbreak,20000), 3, "x.coord","y.coord",
 
 
 ### mapR
-* **URL:** [https://...](https://...)
-* **Status:** all good, xxx needs more work, etc.
-* **Can be installed:** yes/no
-* **Passes the check:** yes/no
-* **Short description:** what does your package do?
+* **Package name:** mapR (but I think something like epimap would fit better)
+* **URL:** [https://github.com/Hackout2/mapR](https://github.com/Hackout2/mapR)
+* **Status:** Needs more work, debugging and documentation. Some ideas still have to be implemented...
+* **Can be installed:** no
+* **Passes the check:** no
+* **Short description:** A set of functions to quickly and easily create interactive maps based on Leaflet. Designed to work with mapData via sp objects. Also implements some functions to convert more complex objects (like contourlines, graphs, ...) into sp object - this can be interesting beyond epidemiological applications.
 
 
 
